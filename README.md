@@ -1,17 +1,22 @@
 # آریا ساخت | ARYA SAKHT
 
-سایت شرکتی شرکت ساختمانی آریا ساخت.
+سایت شرکتی شرکت ساختمانی آریا ساخت با سئوی کامل.
 
-## اجرا محلی
+## لینک زنده
 
-فایل `index.html` را در مرورگر باز کنید یا با یک سرور استاتیک سرو کنید:
+https://momatsas6-ui.github.io/arya-sakht/
 
-```bash
-npx serve .
-```
+(اگر ۴۰۴ بود: Settings → Pages → Source: **GitHub Actions**)
 
-## GitHub Pages
+## سئو
 
-ریپازیتوری عمومی است. پس از فعال‌سازی Pages از Settings → Pages روی branch `main` و پوشه `/ (root)`، آدرس سایت این خواهد بود:
+- Title / Description / Keywords / Canonical / hreflang
+- Open Graph و Twitter Card
+- JSON-LD: Organization, LocalBusiness, GeneralContractor, FAQPage, BreadcrumbList, WebSite
+- robots.txt و sitemap.xml
+- بخش FAQ معنایی
+- دسترسی‌پذیری (skip-link، aria)
 
-`https://momatsas6-ui.github.io/arya-sakht/`
+## استقرار
+
+Workflow: `.github/workflows/pages.yml`
